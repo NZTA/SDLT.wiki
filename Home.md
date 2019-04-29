@@ -10,9 +10,10 @@ The SDLT is built from 5 fundamental pieces of functionality:
 
 More Information:
 - [The Deliverable Types (The 4 Pillars)](https://github.com/NZTA/SDLT/wiki/The-Deliverable-Types)
-- Tasks
-- Functionality/Component Selection and Security Controls
-- The Approval Process
+- [Tasks](https://github.com/NZTA/SDLT/wiki/Tasks)
+- [Functionality/Component Selection and Security Controls](https://github.com/NZTA/SDLT/wiki/Component-Selection)
+- [User Flow](https://github.com/NZTA/SDLT/wiki/User-Flow)
+- [The Approval Process](https://github.com/NZTA/SDLT/wiki/Approval-Process)
 
 Tips and Tricks:
 - Checking Tasks Quickly
