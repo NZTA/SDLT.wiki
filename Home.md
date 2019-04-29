@@ -1,0 +1,18 @@
+# The Security Development Lifecycle Tool (SDLT)
+
+The SDLT is a self-service web-app that provides a workflow through a Security Development Lifecycle process. This tool collects information about a deliverable and determines the tasks the submitter must complete in order to get approval for a production deployment.
+
+The SDLT is built from 5 fundamental pieces of functionality:
+1. A set of questions tailored to your delivery type
+2. A collection of tasks to be completed prior to receiving security and business approval
+3. Integration with JIRA for the creation of tickets with Security Tasks (Controls)
+4. Automated approval handling of Security Architects, Chief Information Security Officer and Business Owner.
+
+More Information:
+- The Deliverable Types (The 4 Pillars)
+- Tasks
+- Functionality/Component Selection and Security Controls
+- The Approval Process
+
+Tips and Tricks:
+- Checking Tasks Quickly
