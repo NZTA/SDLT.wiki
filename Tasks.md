@@ -1,18 +1,28 @@
-Tasks
+## Tasks
+A task is a unit of work that is created when a pillar is submitted to the SDLT. Each task has a specific purpose and will be created based on how the submitter answers questions. All pillar questions can be configured to create a task requirement when an answer is chosen.
 
-## User Flow
-1. A user enters the SDLT landing page
-2. The user selects the type of deliverable applicable
-3. The SDLT displays a "key information" page
-4. The user clicks "Start" to begin the submission.
-5. The user (submitter) answers the questions within that pillar
-6. The submitter reviews their responses before submitting to the SDLT
-7. The SDLT processes the responses and creates the appropriate Tasks to be completed
-8. The submitter completes the tasks through the SDLT
-9. Once all tasks have been completed, the SDLT enables the "Submit for Approval" button
-10. The submitter then submits their submission for approval
-11. Members of the Security Architect group get an email asking them to review and approve
-12. Once Security Architect approves the submission
-13. The SDLT emails the Business Owner and Chief Information Security Officer asking them to review and approve
-14. The Business Owner approves the submission
-15. The submitter gets an email notifying them of the approved submission
+_Note: If two questions in the same pillar create the same task, only one instance of that task will be created for the user to complete. A pillar therefore can have multiple paths to creating the same task without causing issues._
+
+While there are two task types (questionnaire and component selection), all tasks except 1 will be a questionnaire type.
+
+A questionnaire type is a questionnaire in the same way as a pillar is a questionnaire. The user is given a list of questions they must complete before the task is finished.
+
+Tasks have some minor variances from questionnaires:
+1. A task can spawn a new task. If you create a task within a task, that task will be added to the submission. The submitter will need to complete this new task as well as existing tasks before their submission can be sent for approval
+2. A task can return a result. This result is then assigned to this task as the outcome. This is used when determining a risk rating or information classification
+
+The default tasks provided with the SDLT are:
+* Information Classification - Determination of the classification of information based on New Zealand Government standards.
+* GCIO105 - A carbon copy of the DIA ICT Cloud Security Risk Assessment spreadsheet provided to Agencies for use when vetting external organisations.
+* GCIO105 Agency - The GCIO105 questions for the Agency to complete
+* GCIO105 Vendor - The GCIO105 questions for the vendor to complete questions
+* Penetration Test - The collection of penetration test and remediation information
+* Initial Risk Assessment - The initial risk rating for a deliverable based on high level information
+* Controls Validation Audit - Attestation that controls have been implemented as required
+* Component Selection - No components have been provided by default
+* Privacy Threshold Assessment
+* Privacy Impact Assessment
+* Third-Party PCI-DSS Assessment
+* Security Risk Assessment
+* PCI-DSS Assessment
+
