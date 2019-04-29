@@ -9,7 +9,7 @@ The SDLT is built from 5 fundamental pieces of functionality:
 4. Automated approval handling of Security Architects, Chief Information Security Officer and Business Owner.
 
 More Information:
-- The Deliverable Types (The 4 Pillars)
+- [The Deliverable Types (The 4 Pillars)]
 - Tasks
 - Functionality/Component Selection and Security Controls
 - The Approval Process
