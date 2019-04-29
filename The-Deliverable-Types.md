@@ -17,22 +17,12 @@ Information is gathered on functionality, this is used by the Chief Information 
 By default, this pillar does not have any tasks associated with it. Completion time for a submission is <15 minutes.
 
 ## Software-as-a-Service Adoption
+This pillar is focused on validating a Cloud SaaS product and vendor. In line with the New Zealand Government's Digital Risk Assessment procedures this pillar is focused around ascertaining the risk to organisational data when stored in a cloud product. 
 
+## Solution or Initial Software Release
+This is for projects and products being released for the first time (version 1.0). The SDLT will work the project through all of the required security assurance tasks. 
 
+This pillar is designed to be started once a project has completed the high level design and the design has been approved by an internal architecture review board.
 
-## User Flow
-1. A user enters the SDLT landing page
-2. The user selects the type of deliverable applicable
-3. The SDLT displays a "key information" page
-4. The user clicks "Start" to begin the submission.
-5. The user (submitter) answers the questions within that pillar
-6. The submitter reviews their responses before submitting to the SDLT
-7. The SDLT processes the responses and creates the appropriate Tasks to be completed
-8. The submitter completes the tasks through the SDLT
-9. Once all tasks have been completed, the SDLT enables the "Submit for Approval" button
-10. The submitter then submits their submission for approval
-11. Members of the Security Architect group get an email asking them to review and approve
-12. Once Security Architect approves the submission
-13. The SDLT emails the Business Owner and Chief Information Security Officer asking them to review and approve
-14. The Business Owner approves the submission
-15. The submitter gets an email notifying them of the approved submission
+## Software Feature Release or Bug-fix
+This is for product or software releases after the initial release. This pillar is constructed to determine the risk impact of the change so required tasks can be created and completed.
