@@ -91,6 +91,8 @@ cd ../
 ```
 Finally, you want to edit `SDLT/app/_config/theme.yml` to ensure the `sdlt` theme is enabled. This can be done by replacing `simple` with `sdlt` if you picked the `simple` theme during installation.
 
+At this point, you can restart Apache and have SS pick up all changes/configurations required to run the SDLT.
+
 ### Importing Questions and Pillars from NZTA Set
 The NZ Transport Agency is providing it's configuration for the SDLT as part of the Open Source product. This means you can import all of the questions and configuration the Transport Agency is using.
 
