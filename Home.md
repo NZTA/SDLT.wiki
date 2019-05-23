@@ -9,7 +9,7 @@ The SDLT is built from 5 fundamental pieces of functionality:
 4. Automated approval handling of Security Architects, Chief Information Security Officer and Business Owner.
 
 More Information:
-- [Installation/Setup Instructions - Apache](https://github.com/NZTA/SDLT/wiki/Installation-Setup-APache)
+- [Installation/Setup Instructions - Apache](https://github.com/NZTA/SDLT/wiki/Installation-Setup-Apache)
 - [Installation/Setup Instructions - Nginx](https://github.com/NZTA/SDLT/wiki/Installation-Setup-Nginx)
 - [The Deliverable Types (The 4 Pillars)](https://github.com/NZTA/SDLT/wiki/The-Deliverable-Types)
 - [Tasks](https://github.com/NZTA/SDLT/wiki/Tasks)
