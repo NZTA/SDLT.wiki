@@ -37,9 +37,6 @@ Now, we need to change permissions on the folder where SDLT is stored so that ng
 
 You can now attempt to access your SDLT installation through `http://sdlt.int`. You may need to add a localhost entry to ensure appropriate lookup.
 
-### Other folder/web setup
-Next you will want to visit `http://sdlt.int` to start the installation. 
-
 ### MySQL 8 Setup and Configuration
 For the purposes of this installation, we'll be using MySQL8 within a Docker container to give us a quick database.
 We will start a Docker container with MySQL8, then attach ourselves to it so we can enable remote login with password as this is disabled by default in version 8.
