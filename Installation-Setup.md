@@ -49,7 +49,7 @@ A simple, usable configuration file is:
     </Directory>
 </VirtualHost>
 ```
-Next, create the `asset` folder in `/sdlt_deployment/SDLT/public`
+Next, create the `assets` folder in `/sdlt_deployment/SDLT/public`
 
 Now, we need to change permissions on the folder where SDLT is stored so that Apache can correctly work with it. This is done with `chmod -R wwwrun.www /sdlt_deployment/SDLT`
 
