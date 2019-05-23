@@ -64,10 +64,30 @@ Next you will want to visit `http://sdlt.int` to start the installation. If you 
 For the purposes of this installation, we'll be using MySQL8 within a Docker container to give us a quick database.
 We will start a Docker container with MySQL8, then attach ourselves to it so we can enable remote login with password as this is disabled by default in version 8.
 ```
-docker run --name sdlt-mysql -e MYSQL_ROOT_PASSWORD=rootpassword -d mysql:8
+docker run --name sdlt-mysql -e MYSQL_ROOT_PASSWORD=rootpassword -p 3306:3306 -d mysql:8
 docker exec -it sdlt-mysql bash
 mysql -p
 CREATE USER 'sdlt'@'%' IDENTIFIED BY 'sdltpassword';
+GRANT ALL PRIVILEGES ON *.* TO 'sdlt'@'%'
+ALTER USER 'sdlt'@'%' IDENTIFIED WITH mysql_native_password BY 'sdltpassword';
+```
+
+### Install Silverstripe
+Now you can visit `http://sdlt.int` to install silverstripe. The database connection should work without issue.
+
+### Getting access to the Admin panel
+Visiting `http://sdlt.int/admin?showloginform=1` should give you access to login with your admin credentials. If no login box appears, delete `/SDLT/app/_config/auth.yml` and restart apache.
+
+### Silverstripe Setup
+Once that is all complete. From the `/sdlt_deployment/SDLT` folder, as user `wwwrun` execute:
+```
+vendor/bin/sake dev/build flush=
+cd themes/sdlt
+npm install
+./node_modules/.bin/gulp build
+cd ../../
+composer vendor-expose
+cd ../
 ```
 
 
