@@ -89,6 +89,8 @@ cd ../../
 composer vendor-expose
 cd ../
 ```
+Finally, you want to edit `SDLT/app/_config/theme.yml` to ensure the `sdlt` theme is enabled. This can be done by replacing `simple` with `sdlt` if you picked the `simple` theme during installation.
+
 
 
 
