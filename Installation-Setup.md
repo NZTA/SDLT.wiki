@@ -8,16 +8,16 @@
 ### Grabbing the source code
 From your Linux command line, make a folder to house the code and download the SDLT code from GitHub
 ```
-$mkdir sdlt_deployment
-$cd sdlt_deployment
-$git clone https://github.com/NZTA/SDLT
+mkdir sdlt_deployment
+cd sdlt_deployment
+git clone https://github.com/NZTA/SDLT
 ```
 note: For the rest of this tutorial, we'll use /sdlt_deployment as the path to your sdlt_deployment folder.
 
 ### Install remaining vendor modules with Composer
 ```
-$cd SDLT
-$composer install
+cd SDLT
+composer install
 ```
 When this completes you should receive the message
 ```
@@ -45,7 +45,7 @@ A simple, usable configuration file is:
     <Directory "/sdlt_deployment/SDLT/public">
         Options Indexes FollowSymLinks MultiViews
         AllowOverride All
-        Require all denied
+        Require all granted
     </Directory>
 </VirtualHost>
 ```
