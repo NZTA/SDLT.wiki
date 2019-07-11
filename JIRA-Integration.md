@@ -132,9 +132,7 @@ When creating the JIRA ticket we need to break the text into multiple areas.
 - Paragraph for blank line
 - Paragraph for bottom section
 
-### The Top Section
-The top section is a paragraph with text and emoji fields alternating for when we're putting in the emojis to represent the cross_mark, link and check_mark.
-
+This is quite a long piece of JSON, you can view the entire thing at: 
 
 
 ## The "Controls" Heading
