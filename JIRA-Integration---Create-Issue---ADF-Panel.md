@@ -1,0 +1,78 @@
+```
+      "content": [        
+        {
+          "type": "panel",
+          "attrs": {
+            "panelType": "warning"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Below is a list of the security controls that should be implemented for this product. Those marked as "
+                },
+                {
+                  "type": "emoji",
+                  "attrs": {
+                    "shortName": ":cross_mark:"
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " (cross_mark) have been designated as intended by the solution designer and should be implemented. Those marked as "
+                },
+                {
+                  "type": "emoji",
+                  "attrs": {
+                    "shortName": ":link:"
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " (link) have been marked as not-applicable and do not need to be implemented. When a control has been implemented, it moves from intended "
+                },
+                {
+                  "type": "emoji",
+                  "attrs": {
+                    "shortName": ":cross_mark:"
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " (cross_mark) to realised "
+                },
+                {
+                  "type": "emoji",
+                  "attrs": {
+                    "shortName": ":check_mark:"
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": " (check_mark). Please update this ticket description with the new emoji when you have implemented a control."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": " "
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "If you have any questions about this process, please contact the security architects (security.architects@nzta.govt.nz)"
+                }
+              ]
+            }
+          ]
+        }
+```
