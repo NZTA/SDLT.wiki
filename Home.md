@@ -17,5 +17,8 @@ More Information:
 - [User Flow](https://github.com/NZTA/SDLT/wiki/User-Flow)
 - [The Approval Process](https://github.com/NZTA/SDLT/wiki/Approval-Process)
 
+Design Documentation:
+- [JIRA Integration](https://github.com/NZTA/SDLT/wiki/JIRA-Integration)
+
 Tips and Tricks:
 - Checking Tasks Quickly
