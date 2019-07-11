@@ -17,11 +17,11 @@ The SDLT calls /rest/api/3/issue with a POST to create the issue. The SDLT is us
 
 To test the API calls you can use curl with the command:
 
-`curl -D- -u <userid>:<apitoken> -X POST --data @issue.json -H "Content-Type: application/json" https://mysite.atlassian.net/rest/api/3/issue/`
+```curl -D- -u <userid>:<apitoken> -X POST --data @issue.json -H "Content-Type: application/json" https://mysite.atlassian.net/rest/api/3/issue/```
 
 This will load details from a file issue.json. An example issue.json is:
 
-`
+```
 {
   "fields": {
     "project": {
@@ -48,17 +48,95 @@ This will load details from a file issue.json. An example issue.json is:
     }
   }
 }
-`
+```
 
-A success message will return you the URL of your new ticket. `{"id":"21971","key":"MYPROJECT-10","self":"https://mysite.atlassian.net/rest/api/3/issue/21971"}`
+A success message will return you the URL of your new ticket. ```{"id":"21971","key":"MYPROJECT-10","self":"https://mysite.atlassian.net/rest/api/3/issue/21971"}```
 
 ## Reading a Ticket
 The SDLT calls /rest/api/3/issue/<issue_id/key> with a GET to create the issue. The SDLT is using an Atlassian API Token on a dedicated JIRA user account to create/read issues. 
 
 To test the API calls you can use curl with the command:
 
-`curl -D- -u <userid>:<apitoken> -X GET -H "Content-Type: application/json" https://mysite.atlassian.net/rest/api/3/issue/MYPROJECT-10`
+```curl -D- -u <userid>:<apitoken> -X GET -H "Content-Type: application/json" https://mysite.atlassian.net/rest/api/3/issue/MYPROJECT-10```
 
 This will return a complete JSON block containing all information in the ticket. The field we're interested in is the 'description' field. The contents of this field will be formatted the same as the creation.
 
 # Building the JSON To Create a Ticket
+The SDLT breaks the ticket down into four logical areas.
+* The heading that says "Instructions"
+* The panel that containt the instructions
+* The heading that says "Controls"
+* The list of controls and their descriptions
+
+## Skeleton JSON
+JIRA requires a skeleton JSON block to be used to build the ticket request. For the SDLT we use:
+
+```
+{
+  "fields": {
+    "project": {
+      "key": "<JIRA_PROJECT_KEY>"
+    },
+    "summary": "<TICKET_TITLE>",
+    "description": {
+      "type": "doc",
+      "version": 1,
+      "content": [
+      ]
+    },
+    "issuetype": {
+      "name": "Task"
+    }
+  }
+}
+```
+
+From this skeleton, everything goes inside the ```[ and ]``` tags as part of the description's content node. 
+
+The SDLT by default, names each ticket as "SDLT Controls - <COMPONENT_NAME>" where the component name is the technological component being used (e.g. Relational Database)
+
+## The "Instructions" Heading
+To create the heading at the top of the ticket that says "Instructions" we will use a Level 1 Heading (H1). This is done by adding this block to content (_Note: Including the content field here to show exactly how it should be laid out_).
+```
+"content": [
+{
+  "type": "heading",
+  "attrs": {
+    "level": 1
+  },
+  "content": [
+  {
+    "type": "text",
+    "text": "Instructions"
+  }
+  ]
+}
+]
+```
+
+## The Instructions Panel
+Next we want to create a warning panel with the instructions for the user. The text we use as a default in the SDLT is:
+```
+Below is a list of the security controls that should be implemented for this product. Those marked as 
+(cross_mark) have been designated as intended by the solution designer and should be implemented. 
+Those marked as (link) have been marked as not-applicable and do not need to be implemented. When a 
+control has been implemented, it moves from intended (cross_mark) to realised (check_mark). Please 
+update this ticket description with the new emoji when you have implemented a control.
+
+If you have any questions about this process, please contact the security architects 
+(security.architects@nzta.govt.nz)
+```
+
+When creating the JIRA ticket we need to break the text into multiple areas.
+- Paragraph for top section
+- Paragraph for blank line
+- Paragraph for bottom section
+
+### The Top Section
+The top section is a paragraph with text and emoji fields alternating for when we're putting in the emojis to represent the cross_mark, link and check_mark.
+
+
+
+## The "Controls" Heading
+This is the same as the Instructions Heading, just the text has been changed.
+
