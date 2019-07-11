@@ -132,9 +132,54 @@ When creating the JIRA ticket we need to break the text into multiple areas.
 - Paragraph for blank line
 - Paragraph for bottom section
 
-This is quite a long piece of JSON, you can view the entire thing at: 
-
+This is quite a long piece of JSON, you can view the entire thing at: [JSON for ADF Panel](https://github.com/NZTA/SDLT/wiki/JIRA-Integration-ADF-Panel)
 
 ## The "Controls" Heading
 This is the same as the Instructions Heading, just the text has been changed.
 
+## The list of Controls and Descriptions
+While we could've used built-in list types for the controls, we decided to keep things simple and just use paragraph nodes. Each control has two paragraph nodes (status + name, description). The paragraph nodes are chained together within the ticket's description field.
+
+When reading the tickets for updating the control implementation information, the SDLT looks for a paragraph that starts with one of the emojis (cross_mark, check_mark or link). The SDLT will parse the control status (emoji) and control name to update the SDLT's Control Implementation Status task.
+
+When building the JSON for creating the issue, the SDLT will use the following template.
+```
+{
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "emoji",
+              "attrs": {
+                "shortName": ":cross_mark:"
+              }
+            },
+            {
+              "type": "text",
+              "text": " <CONTROL NAME>",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "    "
+            },
+            {
+              "type": "text",
+              "text": "<CONTROL DESCRIPTION>"
+            }
+          ]
+        },
+
+```
+
+# A Full Example
+The following link is a full JSON example that creates a ticket with 3 controls (intended, not-applicable and realised).
+[Full SDLT JIRA Example](https://github.com/NZTA/SDLT/wiki/JIRA-Integration-Full-Example)
