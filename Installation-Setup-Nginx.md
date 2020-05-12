@@ -45,7 +45,7 @@ docker run --name sdlt-mysql -e MYSQL_ROOT_PASSWORD=rootpassword -p 3306:3306 -d
 docker exec -it sdlt-mysql bash
 mysql -P3306 -p
 CREATE USER 'sdlt'@'%' IDENTIFIED BY 'sdltpassword';
-GRANT ALL PRIVILEGES ON *.* TO 'sdlt'@'%'
+GRANT ALL PRIVILEGES ON *.* TO 'sdlt'@'%';
 ALTER USER 'sdlt'@'%' IDENTIFIED WITH mysql_native_password BY 'sdltpassword';
 ```
 
