@@ -43,7 +43,7 @@ We will start a Docker container with MySQL8, then attach ourselves to it so we 
 ```
 docker run --name sdlt-mysql -e MYSQL_ROOT_PASSWORD=rootpassword -p 3306:3306 -d mysql:8
 docker exec -it sdlt-mysql bash
-mysql -p
+mysql -P3306 -p
 CREATE USER 'sdlt'@'%' IDENTIFIED BY 'sdltpassword';
 GRANT ALL PRIVILEGES ON *.* TO 'sdlt'@'%'
 ALTER USER 'sdlt'@'%' IDENTIFIED WITH mysql_native_password BY 'sdltpassword';
