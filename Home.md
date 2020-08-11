@@ -13,11 +13,11 @@ Installation/Setup Instructions:
 - [Installation/Setup Instructions - Docker](https://github.com/NZTA/SDLT/wiki/Installation-Setup-Docker)
 
 Basic Concepts
-- Pillars
-- Tasks
-- Questionnaires
-- Approval Flow
-- Digital Security Risk Assessment
+- [Pillars](https://github.com/NZTA/SDLT/wiki/Basic-Concepts-Pillars)
+- [Tasks](https://github.com/NZTA/SDLT/wiki/Basic-Concepts-Tasks)
+- [Questionnaires](https://github.com/NZTA/SDLT/wiki/Basic-Concepts-Questionnaires)
+- [Approval Flow](https://github.com/NZTA/SDLT/wiki/Basic-Concepts-Approval-Flow)
+- [Digital Security Risk Assessment](https://github.com/NZTA/SDLT/wiki/Basic-Concepts-DSRA)
 
 Basic Configuration
 - Accessing the Administration Panel and Customisation
