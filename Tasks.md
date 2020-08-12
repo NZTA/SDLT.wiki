@@ -1,11 +1,9 @@
 ## Tasks
-A task is a unit of work that is created when a pillar is submitted to the SDLT. Each task has a specific purpose and will be created based on how the submitter answers questions. All pillar questions can be configured to create a task requirement when an answer is chosen.
+When a pillar has been submitted, a list of tasks will be created and displayed on the summary screen. Tasks require completion within the SDLT before the submission can be submitted for approval. Each task has a specific purpose and will be created based on how the submitter answers questions. All pillar questions can be configured to create a task requirement when an answer is chosen.
 
 _Note: If two questions in the same pillar create the same task, only one instance of that task will be created for the user to complete. A pillar therefore can have multiple paths to creating the same task without causing issues._
 
-While there are two task types (questionnaire and component selection), all tasks except 1 will be a questionnaire type.
-
-A questionnaire type is a questionnaire in the same way as a pillar is a questionnaire. The user is given a list of questions they must complete before the task is finished.
+The majority of task types are questionnaires in the admin panel. A questionnaire type is a questionnaire in the same way as a pillar is a questionnaire. The user is given a list of questions they must complete before the task is finished.
 
 Tasks have some minor variances from questionnaires:
 1. A task can spawn a new task. If you create a task within a task, that task will be added to the submission. The submitter will need to complete this new task as well as existing tasks before their submission can be sent for approval
