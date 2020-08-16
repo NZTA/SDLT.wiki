@@ -16,6 +16,7 @@ Basic Concepts
 - [Pillars (Deliverable Types)](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Pillars)
 - [Tasks](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Tasks)
 - [Questionnaires](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Questionnaires)
+- [Approval Flow](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-User-Flow)
 - [Approval Flow](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Approval-Flow)
 - [Digital Security Risk Assessment](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-DSRA)
 
