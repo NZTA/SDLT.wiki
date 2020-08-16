@@ -15,3 +15,12 @@ Completion time for a submission is <15 minutes.
 
 ## Software as a Service (or Cloud Service)
 Where a user wants to adopt a SaaS product or Cloud Service. In line with the New Zealand Government's Digital Risk Assessment procedures this pillar is focused around ascertaining the risk to organisational data when stored in a cloud product.
+
+## Solution or Initial Software Release
+This is for projects and products being released for the first time (version 1.0). The SDLT will work the project through all of the required security assurance tasks. 
+
+This pillar is designed to be started once a project has completed the high level design and the design has been approved by an internal architecture review board.
+
+## Software Feature Release or Bug-fix
+This is for product or software releases after the initial release. This pillar is constructed to determine the risk impact of the change so required tasks can be created and completed.
+
