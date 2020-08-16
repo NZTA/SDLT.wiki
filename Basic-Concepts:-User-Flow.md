@@ -21,17 +21,18 @@ A person who is responsible for the approval of a submission can click the "awai
 
 ## Short-breakdown of user flow
 1. A user enters the SDLT landing page
-2. The user selects the type of deliverable applicable
+2. The user selects a pillar for their type of deliverable
 3. The SDLT displays a "key information" page
 4. The user clicks "Start" to begin the submission.
 5. The user (submitter) answers the questions within that pillar
 6. The submitter reviews their responses before submitting to the SDLT
 7. The SDLT processes the responses and creates the appropriate Tasks to be completed
 8. The submitter completes the tasks through the SDLT
-9. Once all tasks have been completed, the SDLT enables the "Submit for Approval" button
-10. The submitter then submits their submission for approval
-11. Members of the Security Architect group get an email asking them to review and approve
-12. Once Security Architect approves the submission
-13. The SDLT emails the Business Owner and Chief Information Security Officer asking them to review and approve
-14. The Business Owner approves the submission
-15. The submitter gets an email notifying them of the approved submission
+9. Tasks that require approval when completed by the submitter will email their approval groups to be approved
+10. Once all tasks have been approved/completed, the SDLT enables the "Submit for Approval" button
+11. The submitter then submits their submission for approval
+12. Members of the Security Architect group get an email asking them to review and approve
+13. Once Security Architect approves the submission
+14. The SDLT emails the Business Owner and Chief Information Security Officer asking them to review and approve
+15. The Business Owner approves the submission
+16. The submitter gets an email notifying them of the approved submission
