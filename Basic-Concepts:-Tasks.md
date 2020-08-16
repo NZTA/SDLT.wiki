@@ -3,6 +3,8 @@ A task is a discrete piece of work that must be completed by the user prior to s
 
 _Note: If two questions in the same pillar create the same task, only one instance of that task will be created for the user to complete. A pillar therefore can have multiple paths to creating the same task without causing issues._
 
+_Note: Tasks can be configured to have approval groups on them. The task will be marked as "awaiting approval" when the user completes it. Once it has been approved, it'll be marked as "Approved by X". Only after it's approved will the SDLT consider it complete._
+
 Tasks can be any of the 5 major object types within the SDLT. The currently supported types are:
 1. Questionnaire
 2. Risk Questionnaire
