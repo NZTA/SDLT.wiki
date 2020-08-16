@@ -7,14 +7,14 @@ The SDLT is built from 3 fundamental pieces of functionality:
 2. A collection of tasks to be completed prior to receiving security and business approval
 3. Automated approval handling of Security Architects, Chief Information Security Officer and Business Owner.
 
-Installation/Setup Instructions (Linux only):
+#### Installation/Setup Instructions (Linux only)
 - [Installation/Setup Instructions - Apache](https://github.com/NZTA/SDLT/wiki/Installation-Setup-Apache)
 - [Installation/Setup Instructions - Nginx](https://github.com/NZTA/SDLT/wiki/Installation-Setup-Nginx)
 - [Installation/Setup Instructions - Docker](https://github.com/NZTA/SDLT/wiki/Installation-Setup-Docker)
 
 _Note: The SDLT has not been tested to work on Windows. Please use a Linux based Operating System_
 
-Basic Concepts
+#### Basic Concepts
 - [Pillars (Deliverable Types)](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Pillars)
 - [Tasks](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Tasks)
 - [Questionnaires](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Questionnaires)
@@ -22,7 +22,7 @@ Basic Concepts
 - [Approval Flow](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Approval-Flow)
 - [Digital Security Risk Assessment](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-DSRA)
 
-Basic Configuration
+#### Basic Configuration
 - Accessing the Administration Panel and Customisation
 - Creating a new Pillar
 - Creating a new Task
