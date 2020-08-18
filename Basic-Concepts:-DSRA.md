@@ -20,10 +20,8 @@ This process can be started after the high-level design is understood, so at the
 The DSRA purposely sets out to gamify the risk assessment process. Everything within the DSRA has scores attached to it that influence the level of risk up or down. This encourages delivery teams to work with the DSRA to figure out the best return on investment for them. They can choose controls that work best with their delivery time-frames and budgets, but ultimately bring their final risk position down to an acceptable level.
 
 ### Key Information
-1. Higher Risks, But can get to low
-2. Only critical systems listed, default is moderate
-
-**Flesh this out**
+1. The DSRA will almost always give the user a higher starting risk position than the manual process. This is because of the shift from qualitative to quantitative and absolute risk to controllable risk. All users will be able to implement controls to reduce their risk rating to "Low" within the methodology. The outcome from a user perspective in terms of "effort required" should not change from standard good practice.
+2. The "Initial Impact Assessment" only lists ~20 systems. This is because we have an "Other/Not-Listed" category that is a catch-all set at "Moderate" in terms of impact levels. This is a nice compromise between complexity and coverage.
 
 ### What are the Risks
 The SDLT ships with a pre-configured DSRA that represents 6 risks. These risks represent the CIA triad as well as some practical risks that are applicable to the Transport Agency. Removal of risks is not necessary if they are not applicable to your scenario. Risks will only show up in the DSRA when they have an assigned impact through the Risk Questionnaire.
