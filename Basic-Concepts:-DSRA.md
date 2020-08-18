@@ -88,7 +88,7 @@ Likelihood is represented as a score, not as a percentage or chance in the DSRA.
 
 Likelihood cannot be altered by users or administrators of the SDLT. It's a fixed part of the SDLT/DSRA methodology.
 
-**Add Likelihood Scale**
+**Add Likelihood Scale Image**
 
 ### Calculating: Treatments and Controls
 The contra element to the risk in the DSRA is the treatment. Where a treatment is a recommended control that has not been implement, and a control is a treatment that has been implemented. For the purpose of further discussion, both treatments and controls will be referred to as controls only.
