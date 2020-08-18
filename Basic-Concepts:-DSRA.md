@@ -11,13 +11,19 @@ _Note: For the rest of this page, we'll refer to a control that has not been imp
 The DSRA process is score based. The delivery team will get an impact score and a likelihood score. They'll be able to shop-down their scores by picking treatments from the recommended treatment list that fit with their delivery.
 
 A delivery team can pick from a list of available treatments those that:
-* Fit within the time and budget allowed
-* Reduce the risk position to an acceptable “Low”
+1. Fit within the time and budget allowed
+2. Reduce the risk position to an acceptable “Low”
 As each treatment is implemented, the risk value shown in the DSRA moves. This provides an ongoing “live” view of risk to the delivery team. 
 
 This process can be started after the high-level design is understood, so at the very beginning of the project life-cycle. The decision of controls to be implemented to shop-down risk can be incorporated into the high-level design with the knowledge that the final risk rating will be acceptable to the agency. This provides full transparency to the delivery team and persons accepting risk on behalf of the Agency.
 
 The DSRA purposely sets out to gamify the risk assessment process. Everything within the DSRA has scores attached to it that influence the level of risk up or down. This encourages delivery teams to work with the DSRA to figure out the best return on investment for them. They can choose controls that work best with their delivery time-frames and budgets, but ultimately bring their final risk position down to an acceptable level.
+
+### Key Information
+1. Higher Risks, But can get to low
+2. Only critical systems listed, default is moderate
+
+**Flesh this out**
 
 ### What are the Risks
 The SDLT ships with a pre-configured DSRA that represents 6 risks. These risks represent the CIA triad as well as some practical risks that are applicable to the Transport Agency. Removal of risks is not necessary if they are not applicable to your scenario. Risks will only show up in the DSRA when they have an assigned impact through the Risk Questionnaire.
@@ -39,12 +45,54 @@ The DSRA looks only at controllable risk. This means risk that is within the con
 ### Impact x Likelihood = Current Risk Rating
 The DSRA uses the traditional approach of having a matrix and calculating the risk rating by looking up Impact x Likelihood. This approach was purposely retained to make it easier to understand for users. It is expected that most people are familiar with tradtional  
 
-![Hipster Greyhound](https://github.com/Zaita/DevOpsTest/blob/master/hipster_greyhound.jpg)
+**ADD: Risk Questionnaire Result Image**
 
 ### Calculating: Impact
+The DSRA looks at potential impact based on:
+1. The systems your deliverable interacts with (transmits data to or receives data from)
+2. The data your system handles (stores, transmits or receives)
+
+Systems and Data are both pre-classified with impact scores. These impact levels are combined and worked through some math to come out with a final impact rating. This means that any change that transmits or receives data from "System A" will have the impact ratings for "System A" added to the calculation. This has been designed to account for concepts such as lateral movement within a network etc.
+
+**Add: Risk Impact Legend Image**
+
+The impact score for each risk is calculated by looking at the scores added to all systems and data that the user selects as part of their "Initial Impact Assessment" risk questionnaire. In the following example, we'll consider the "Information Disclosure" risk.
+
+The user selects the following data:
+First Name, Last Name, Address
+And the following systems:
+System 1, System 2
+Where the following Information Disclosure scores have been assigned:
+```
+First Name - 4
+Last Name - 4
+Address - 29
+System 1 - 29
+System 2 - 31
+```
+The math would be:
+```
+X = 4 + 4 + 29 + 29
+Avg = Average(X)
+Med = Median(X)
+Score = 31 + ((3 x Avg + 2x Med) x 0.25)
+Score = 31 + ((3 x 16.5 + 2 x 16.5) x 0.25)
+Score = 61.625
+```
+
+This is represented as:
+`Score = Max Score + ((3x Average + 2x Median) x 0.25)` => where Median and Average are calculated with the Max Score removed.
+
 ### Calculating: Likelihood
-### Calculating: Current Risk Rating
+Likelihood is represented as a score, not as a percentage or chance in the DSRA. All risks that get allocated to the DSRA will start with a likelihood of 100 and will be adjusted as treatments are implemented. A likelihood can do down when a treatment is implement; and can go up if there is a penalty applied (see "Security Components and Controls" below).
+
+Likelihood cannot be altered by users or administrators of the SDLT. It's a fixed part of the SDLT/DSRA methodology.
+
+**Add Likelihood Scale**
+
 ### Calculating: Treatments and Controls
+
 ### Security Components and Controls
+
 ### Baseline Control Set
 
