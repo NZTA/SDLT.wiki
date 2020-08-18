@@ -20,9 +20,27 @@ This process can be started after the high-level design is understood, so at the
 The DSRA purposely sets out to gamify the risk assessment process. Everything within the DSRA has scores attached to it that influence the level of risk up or down. This encourages delivery teams to work with the DSRA to figure out the best return on investment for them. They can choose controls that work best with their delivery time-frames and budgets, but ultimately bring their final risk position down to an acceptable level.
 
 ### What are the Risks
+The SDLT ships with a pre-configured DSRA that represents 6 risks. These risks represent the CIA triad as well as some practical risks that are applicable to the Transport Agency. Removal of risks is not necessary if they are not applicable to your scenario. Risks will only show up in the DSRA when they have an assigned impact through the Risk Questionnaire.
+
+1. Information Disclosure (incl Privacy Breach) – The information is disclosed to an unauthorised internal or external party.
+2. Information Modification – The information is changed, removing data integrity and truth.
+3. Information Loss – The Agency loses the information and all backups.
+4. Sustained Service Unavailability – The service is gone for an extended or indefinite period.
+5. Degraded Service Performance – The service is having sustained performance issues.
+6. Human Damage or Loss of Life – A person is harmed, or person(s) are killed.
 
 ### Controllable vs Absolute Risk
+The move from a manual qualitative risk framework to a digital quantitative risk framework does require some key changes to the way risk is measured and reported. One of the key changes required is the move from "Absolute" to "Controllable" risk.
+
+Absolute risk means all risk of the encompassing environment, data or systems. A traditional risk assessment methodology will consider the absolute risk and use this as a starting point for the recommendation of treatments. 
+
+The DSRA looks only at controllable risk. This means risk that is within the control of the delivery team for the deliverable that is being accessed. It is expected that all controllable risk be "Low" as reported by the DSRA for a delivery to continue to production.
+
 ### Impact x Likelihood = Current Risk Rating
+The DSRA uses the traditional approach of having a matrix and calculating the risk rating by looking up Impact x Likelihood. This approach was purposely retained to make it easier to understand for users. It is expected that most people are familiar with tradtional  
+
+![Hipster Greyhound](https://github.com/Zaita/DevOpsTest/blob/master/hipster_greyhound.jpg)
+
 ### Calculating: Impact
 ### Calculating: Likelihood
 ### Calculating: Current Risk Rating
