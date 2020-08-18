@@ -113,7 +113,13 @@ e.g. The control “Multi-factor Authentication” may have a likelihood score o
 ### Security Components and Controls
 The SDLT comes pre-configured with 1 security component named the "Agency Baseline Control Set". This control set has ~60 controls that are pre-configured for the default DSRA setup.
 
-The DSRA has "Security Components" where each has many "Controls". Each "Control" has many "Risks". Each "Risk" has 4 weights (Likelihood, Impact, Likelihood Penalty and Impact Penalty). The default configuration only uses a single security component, but the DSRA is designed to allow multiple security components, each with their own control sets. This allows the user to pick the components that are applicable to their delivery and have a more targeted control set. The philosophy being that more security components, each with less controls would allow for a more targeted approach.
+The DSRA has:
+```
+"Security Components" where each has many "Controls"
+Each "Control" has many "Risks"
+Each "Risk" has 4 weights (Likelihood, Impact, Likelihood Penalty and Impact Penalty)
+```
+The default configuration only uses a single security component, but the DSRA is designed to allow multiple security components, each with their own control sets. This allows the user to pick the components that are applicable to their delivery and have a more targeted control set. The philosophy being that more security components, each with less controls would allow for a more targeted approach.
 
 e.g. You could have a Security Component called "Virtual Machines" that had controls specific for the deployment of virtual machines; and another called "Firewall" that had controls specific for the deployment of a firewall. 
 
@@ -126,4 +132,3 @@ For each control, the SDLT provides the user with:
 3. The scores that the DSRA uses to change the risk
 
 This is currently configured for use within the Solution and Technical Change pillars. No SaaS DSRA pre-configuration is currently packaged with the SDLT.
-
