@@ -81,7 +81,9 @@ Score = 61.625
 ```
 
 This is represented as:
-`Score = Max Score + ((3x Average + 2x Median) x 0.25)` => where Median and Average are calculated with the Max Score removed.
+`Score = Max Score + ((3x Average + 2x Median) x 0.25)` => where Median and Average are calculated with the Max Score removed. 
+
+Within the SDLT configuration. This calculation method is named "NZTA Risk Approximation".
 
 ### Calculating: Likelihood
 Likelihood is represented as a score, not as a percentage or chance in the DSRA. All risks that get allocated to the DSRA will start with a likelihood of 100 and will be adjusted as treatments are implemented. A likelihood can do down when a treatment is implement; and can go up if there is a penalty applied (see "Security Components and Controls" below).
@@ -91,8 +93,37 @@ Likelihood cannot be altered by users or administrators of the SDLT. It's a fixe
 **Add Likelihood Scale**
 
 ### Calculating: Treatments and Controls
+The contra element to the risk in the DSRA is the treatment. Where a treatment is a recommended control that has not been implement, and a control is a treatment that has been implemented. For the purpose of further discussion, both treatments and controls will be referred to as controls only.
+
+The calculation of risk creates two values (likelihood and impact) that can be modified by the implementation of a control. 
+Every control has 4 values assigned to it for each risk.
+1. Likelihood – The amount to reduce the likelihood by when the control is implemented
+2. Impact – The amount to reduce the impact by when the control is implemented
+3. Likelihood Penalty – The amount to increase the likelihood by when the control is not implemented
+4. Impact Penalty – The amount to increase the likelihood by when the control is not implemented.
+
+The Likelihood and Impact values will reduce the respective risk scores as controls are implemented. This is how the DSRA users will “shop” down risk. They’ll be able to determine what controls provide the best ROI for their change.
+
+e.g. The control “Multi-factor Authentication” could have a likelihood score of 11 for “Information Disclosure” and 2 for “Information Loss”. When implemented, this control would reduce the current likelihood score by 11 for “Information Disclosure” and by 2 for “Information Loss”.
+
+The Penalties are used to enforce key controls for the Agency. Where a control is mandatory, it’ll have a penalty applied that prevents the reduction of risk to “Low” unless it has been implemented. This allows the Agency to enforce controls like Multi-factor Authentication across all changes where User accounts are being implemented.
+
+e.g. The control “Multi-factor Authentication” may have a likelihood score of 11 and a penalty if 20 for “Information Disclosure”. If this control is implemented, it’d have a net effect of reducing the “Information Disclosure” likelihood rating by 31. If it is not implemented, the likelihood score is increased from it’s based value by 20.
 
 ### Security Components and Controls
+The SDLT comes pre-configured with 1 security component named the "Agency Baseline Control Set". This control set has ~60 controls that are pre-configured for the default DSRA setup.
+
+The DSRA has "Security Components" where each has many "Controls". Each "Control" has many "Risks". Each "Risk" has 4 weights (Likelihood, Impact, Likelihood Penalty and Impact Penalty). The default configuration only uses a single security component, but the DSRA is designed to allow multiple security components, each with their own control sets. This allows the user to pick the components that are applicable to their delivery and have a more targeted control set. The philosophy being that more security components, each with less controls would allow for a more targeted approach.
+
+e.g. You could have a Security Component called "Virtual Machines" that had controls specific for the deployment of virtual machines; and another called "Firewall" that had controls specific for the deployment of a firewall. 
 
 ### Baseline Control Set
+The DSRA comes pre-configured with the "Agency baseline control set". The control set has ~60 controls that are aligned to the New Zealand Information Security Manual (NZISM) “MUST” requirements for Government Agencies.
+
+For each control, the SDLT provides the user with:
+1. A description of what the control is and why it’s important.
+2. Where possible, how to implement the control in line with Technology decisions at the Agency (e.g. what type of multi-factor authentication to use).
+3. The scores that the DSRA uses to change the risk
+
+This is currently configured for use within the Solution and Technical Change pillars. No SaaS DSRA pre-configuration is currently packaged with the SDLT.
 
