@@ -7,3 +7,8 @@ If you want to add or edit a Task, this can be done by accessing the administrat
 _Note: You cannot modify how a task is allocated through it's configuration. This is done by editing the Questionnaire or Task that allocates it to the submission. You can view where the task is allocated by clicking on the `Used On` tab when viewing a task.`
 
 Once inside the task, modifying the questions can be done in the [standard way](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Create-Edit-Questions).
+
+#### Creating Tasks
+When creating new tasks, the types are defined [here](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Tasks). 
+
+The Key Information field is not used for tasks. Feel free to use this for notes or information that would be useful to other people viewing/updating the task.
