@@ -11,4 +11,6 @@ Once inside the task, modifying the questions can be done in the [standard way](
 #### Creating Tasks
 When creating new tasks, the types are defined [here](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Tasks). 
 
-The Key Information field is not used for tasks. Feel free to use this for notes or information that would be useful to other people viewing/updating the task.
+The `Key Information` field is not used for tasks. Feel free to use this for notes or information that would be useful to other people viewing/updating the task.
+
+`Task Approval` is used to define a user group within the SDLT as approvers of the task. This means the task must be approved by one member of the group before the SDLT will consider it complete.
