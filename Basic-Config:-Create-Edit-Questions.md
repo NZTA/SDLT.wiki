@@ -33,7 +33,7 @@ Click `Add answer input field` to add a button to the question. The `label` fiel
 
 _Note: The `text` field has a checkbox to indicate if this input will be the product name. It is highly recommended to include a product name field in every Pillar as this is used for email communication between the SDLT and users_
 
-_Note: The `email` field has a checkbox to indicate if this input will be the business owner. At least one business owner email field must be present in every Pillar questionnaire to ensure the approval flows can be completed.`
+_Note: The `email` field has a checkbox to indicate if this input will be the business owner. At least one business owner email field must be present in every Pillar questionnaire to ensure the approval flows can be completed._
 
 #### Multiple Choice Answers and Risk
 Todo
