@@ -18,5 +18,23 @@ Click `Add answer action field` to add a button to the question. The `label` fie
 Once the answer has been created. A new `tasks` tab will appear in the top right. In this tab you an link tasks to the answer. Tasks linked to the answer will be allocated to the submission at the end of the questionnaire. This is how Pillars allocate tasks to the user's submission.
 
 #### Input Type Questions
+After clicking `Add Question`, fill out the `title`, `heading` and `description`. Then select `input` for the type and click `create`. A new tab will appear in the top right labeled `action input fields`. Click into this to add input fields to your question.
 
+Click `Add answer input field` to add a button to the question. The `label` field is the text that will be displayed to the left of the input object. The `field type` determines how the SDLT solicits information from the user. The different input types are:
+1. `text` - A single line text box
+2. `email` - A single line text box with validation to ensure only email addresses are entered
+3. `textarea` - A multi-line text box to allow the user to add longer text content
+4. `product aspects` - A multi-line text box to allow the user to list different product aspects for the DSRA.
+5. `date` - The user gets a date picker
+6. `release date` - The user gets a date picker. This is stored as a key field against the submission and viewable in the admin `Questionnaire Submissions` area.
+7. `url` - A single line text box with validation to ensure only urls are entered.
+8. `multiple-choice: single selection` - A radio button input
+9. `multiple-choice: multiple selection` - A checkbox input
+
+_Note: The `text` field has a checkbox to indicate if this input will be the product name. It is highly recommended to include a product name field in every Pillar as this is used for email communication between the SDLT and users_
+
+_Note: The `email` field has a checkbox to indicate if this input will be the business owner. At least one business owner email field must be present in every Pillar questionnaire to ensure the approval flows can be completed.`
+
+#### Multiple Choice Answers and Risk
+Todo
 
