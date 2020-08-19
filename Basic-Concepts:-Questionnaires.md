@@ -3,6 +3,8 @@ A questionnaire is one of the core object types in the SDLT. When we refer to a 
 
 A questionnaire is that, a series of questions given to the user where they are asked to provide answers or information that is stored against the submission. 
 
+_Note: In the administration panel, there is a tab called `Questionnaires`. This relates to those questionnaire objects that are available for linking to a Pillar, not the type Questionnaire._
+
 #### Order of Questions
 When a user is working through a questionnaire, they must do so in a chronological order. This is because the user flow is determined by how the questions are answered. The SDLT can skip questions with some basic logic that allows the user to only ask the necessary questions (quickest path first philosophy).
 
