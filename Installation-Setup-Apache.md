@@ -51,7 +51,7 @@ A simple, usable configuration file is:
 ```
 Next, create the `assets` folder in `/sdlt_deployment/SDLT/public`
 
-Now, we need to change permissions on the folder where SDLT is stored so that Apache can correctly work with it. This is done with `chmod -R wwwrun.www /sdlt_deployment/SDLT`
+Now, we need to change permissions on the folder where SDLT is stored so that Apache can correctly work with it. This is done with `chown -R wwwrun.www /sdlt_deployment/SDLT`
 
 You can now attempt to access your SDLT installation through `http://sdlt.int`. You may need to add a localhost entry to ensure appropriate lookup.
 
