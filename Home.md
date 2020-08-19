@@ -27,6 +27,7 @@ _Note: The SDLT has not been tested to work on Windows. Please use a Linux based
 - [Creating/Editing a Pillar](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Create-Edit-Pillar)
 - [Creating/Editing a Task](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Create-Edit-Task)
 - [Creating/Editing Questions](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Create-Edit-Questions)
+- [Digital Security Risk Assessment](https://github.com/NZTA/SDLT/wiki/Basic-Config:-DSRA)
 
 #### Technical Information
 - [JIRA Integration](https://github.com/NZTA/SDLT/wiki/JIRA-Integration)
