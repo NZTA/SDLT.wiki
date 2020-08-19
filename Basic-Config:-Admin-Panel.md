@@ -1,6 +1,6 @@
 ## Accessing the Administration Panel and Customisation
 
-After you have a running installation you can access the administration panel by going to http://<mysdlt-ip>/admin and logging in with the credentials that are in the .env file. If you're running the docker deployment then you'll need to use http://<sdlt-ip>:666/admin as the port mapping is on a non-standard port to prevent potential conflicts.
+After you have a running installation you can access the administration panel by going to `http://sdlt-ip/admin` and logging in with the credentials that are in the `.env` file. If you're running the docker deployment then you'll need to use `http://sdlt-ip:666/admin` as the port mapping is on a non-standard port to prevent potential conflicts.
 
 #### Site Name
 The first thing to change is the site name, this is the value that is shown in the tab of the browser for the user. This can be changed by going to `Settings`. If the `Main` tab is not selected at the top right, select it.
