@@ -19,5 +19,4 @@ A Pillar is a linking of a Questionnaire to the landing page. You can do this th
 
 The `Questionnaire` tab will show you the linked questionnaires. While the SDLT allows you to link multiple questionnaires, only the top one will be accessible to the user.
 
-Alternately, you can click `Questionnaires` on the left menu, then select the `Questionnaires` tab on the top right to see a list of questionnaires in the system. These questionnaires are the only ones that can be linked to a pillar and accessed from the landing page.
- 
+Alternately, you can click `Questionnaires` on the left menu, then select the `Questionnaires` tab on the top right to see a list of questionnaires in the system. These questionnaires are the only ones that can be linked to a pillar and accessed from the landing page. 
