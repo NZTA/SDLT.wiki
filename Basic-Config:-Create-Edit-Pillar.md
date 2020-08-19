@@ -15,7 +15,6 @@ The `Pillars` tab will allow you to modify what pillars show up on the landing s
 
 The `Tasks` tab will allow you to modify what tasks show up as standalone tasks on the landing screen.
 
-#### Modifying a Pillar
 A Pillar is a linking of a Questionnaire to the landing page. You can do this through the `Pillars` tab. Once displayed you will see a list of existing pillars. Clicking inside a pillar will show you the linked questionnaire. You can change the text displayed on the pillar button by modifying the `Label` field and the `Pillar Type` will determine the icon displayed (nothing else).
 
 The `Questionnaire` tab will show you the linked questionnaires. While the SDLT allows you to link multiple questionnaires, only the top one will be accessible to the user.
