@@ -13,4 +13,4 @@ The `Key Information` field is not used for tasks. Feel free to use this for not
 
 `Task Approval` is used to define a user group within the SDLT as approvers of the task. This means the task must be approved by one member of the group before the SDLT will consider it complete.
 
-Once inside the task, modifying the questions can be done in the [standard way](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Create-Edit-Questions).
+Once inside a `Questionnaire` or `Risk Questionnaire` task, modifying the questions can be done in the [standard way](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Create-Edit-Questions).
