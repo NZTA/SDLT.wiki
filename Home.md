@@ -23,9 +23,9 @@ _Note: The SDLT has not been tested to work on Windows. Please use a Linux based
 - [Digital Security Risk Assessment](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-DSRA)
 
 #### Basic Configuration
-- Accessing the Administration Panel and Customisation
-- Creating a new Pillar
-- Creating a new Task
+- [Accessing the Administration Panel and Customisation](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Admin Panel)
+- [Creating a new Pillar](https://github.com/NZTA/SDLT/wiki/Basic-Config:-New Pillar)
+- [Creating a new Task](https://github.com/NZTA/SDLT/wiki/Basic-Config:-New Task)
 
 #### Technical Information
 - [JIRA Integration](https://github.com/NZTA/SDLT/wiki/JIRA-Integration)
