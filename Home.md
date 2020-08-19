@@ -24,7 +24,7 @@ _Note: The SDLT has not been tested to work on Windows. Please use a Linux based
 
 #### Basic Configuration
 - [Accessing the Administration Panel and Customisation](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Admin-Panel)
-- [Creating a new Pillar](https://github.com/NZTA/SDLT/wiki/Basic-Config:-New-Pillar)
+- [Creating/Editing a Pillar](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Create-Edit-Pillar)
 - [Creating a new Task](https://github.com/NZTA/SDLT/wiki/Basic-Config:-New-Task)
 
 #### Technical Information
