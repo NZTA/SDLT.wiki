@@ -3,9 +3,9 @@
 The SDLT comes pre-configured with 4 pillars. If you want to create your own you can do, but this will likely require the addition of a new icon that is displayed on the home screen.
 
 Adding new Icons for new Pillars can be done by:
-1. Adding icon SVG to: /themes/sdlt/src/img/Home/
-2. Adding a Pillar type to: /app/src/Model/Pillar.php
-3. Import Icon and add to switch statement in: /themes/sdlt/src/js/services/HomeDataService.js
+1. Adding icon SVG to: `/themes/sdlt/src/img/Home/`
+2. Adding a Pillar type to: `/app/src/Model/Pillar.php`
+3. Import Icon and add to switch statement in: `/themes/sdlt/src/js/services/HomeDataService.js`
 
 If you want to add or edit a new pillar, this can be done by accessing the administration panel `http://sdlt-ip/admin` and going to `Questionnaires` on the left hand menu. You should have selected the `Dashboards` tab on the top right, then click on the dashboard listed in the center. Once inside the Dashboard view, you'll be modifying the landing page for the SDLT.
 
