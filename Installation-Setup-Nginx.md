@@ -33,9 +33,7 @@ A simple, usable configuration file is: https://docs.silverstripe.org/en/4/getti
 
 Next, create the `assets` folder in `/opt/SDLT/public`
 
-Now, we need to change permissions on the folder where SDLT is stored so that nginx and php can correctly work with it. This is done with `chmod -R nobody.nobody /opt/SDLT`
-
-You can now attempt to access your SDLT installation through `http://sdlt.int`. You may need to add a localhost entry to ensure appropriate lookup.
+Now, we need to change permissions on the folder where SDLT is stored so that nginx and php can correctly work with it. This is done with `chown -R nobody.nobody /opt/SDLT`
 
 ### MySQL 8 Setup and Configuration
 For the purposes of this installation, we'll be using MySQL8 within a Docker container to give us a quick database.
