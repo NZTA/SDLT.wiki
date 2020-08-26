@@ -28,6 +28,7 @@ All modules updated!
 This deployment is using a simple HTTP based connection. We're not covering any deployment of HTTPS/TLS/SSL in this tutorial. We do recommend that you do use HTTPS with appropriate protection.
 
 Create the apache configuration file `/etc/apache2/vhosts.d/sdlt.conf`
+If the "vhosts.d" directory does not exist, you can create the file within `/etc/apache2/sites-available` and sym-link to `/etc/apache2/sites-enabled` or create the file in `/etc/apache2/sites-enabled`
 
 A simple, usable configuration file is:
 ```
@@ -51,7 +52,7 @@ A simple, usable configuration file is:
 ```
 Next, create the `assets` folder in `/sdlt_deployment/SDLT/public`
 
-Now, we need to change permissions on the folder where SDLT is stored so that Apache can correctly work with it. This is done with `chown -R wwwrun.www /sdlt_deployment/SDLT`
+Now, we need to change permissions on the folder where SDLT is stored so that Apache can correctly work with it. This is done with `chown -R wwwrun.www /sdlt_deployment/SDLT` or `chown -R www-data1.www-data /sdlt_deployment/SDLT` depending on distribution.
 
 You can now attempt to access your SDLT installation through `http://sdlt.int`. You may need to add a localhost entry to ensure appropriate lookup.
 
@@ -68,7 +69,7 @@ docker run --name sdlt-mysql -e MYSQL_ROOT_PASSWORD=rootpassword -p 3306:3306 -d
 docker exec -it sdlt-mysql bash
 mysql -p
 CREATE USER 'sdlt'@'%' IDENTIFIED BY 'sdltpassword';
-GRANT ALL PRIVILEGES ON *.* TO 'sdlt'@'%'
+GRANT ALL PRIVILEGES ON *.* TO 'sdlt'@'%';
 ALTER USER 'sdlt'@'%' IDENTIFIED WITH mysql_native_password BY 'sdltpassword';
 ```
 
