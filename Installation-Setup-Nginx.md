@@ -5,14 +5,14 @@
 * PHP 7.2+
 * Git
 
+note: This installation guide assumes you'll be installing the SDLT to /opt/SDLT
+
 ### Grabbing the source code
 From your Linux command line, make a folder to house the code and download the SDLT code from GitHub
 ```
-mkdir sdlt_deployment
-cd sdlt_deployment
+cd /opt/
 git clone https://github.com/NZTA/SDLT
 ```
-note: For the rest of this tutorial, we'll use /sdlt_deployment as the path to your sdlt_deployment folder.
 
 ### Install remaining vendor modules with Composer
 ```
@@ -33,7 +33,7 @@ A simple, usable configuration file is: https://docs.silverstripe.org/en/4/getti
 
 Next, create the `assets` folder in `/sdlt_deployment/SDLT/public`
 
-Now, we need to change permissions on the folder where SDLT is stored so that nginx and php can correctly work with it. This is done with `chmod -R nobody.nobody /sdlt_deployment/SDLT`
+Now, we need to change permissions on the folder where SDLT is stored so that nginx and php can correctly work with it. This is done with `chmod -R nobody.nobody /opt/SDLT`
 
 You can now attempt to access your SDLT installation through `http://sdlt.int`. You may need to add a localhost entry to ensure appropriate lookup.
 
@@ -48,32 +48,61 @@ CREATE USER 'sdlt'@'%' IDENTIFIED BY 'sdltpassword';
 GRANT ALL PRIVILEGES ON *.* TO 'sdlt'@'%';
 ALTER USER 'sdlt'@'%' IDENTIFIED WITH mysql_native_password BY 'sdltpassword';
 ```
+_Note: If you connect to the container soon after starting it. The mysql -p command may fail as the MySQL server has not fully initialized_
 
-### Install Silverstripe
-Now you can visit `http://sdlt.int` to install silverstripe. The database connection should work without issue.
+### Configuring the Environmental Variables
+There is an example .env.example file on /opt/SDLT. Copy this with `cp .env.example .env` and then edit it.
+```
+# Example SDLT SilverStripe 4 settings file
+# https://docs.silverstripe.org/en/4/getting_started/environment_management
 
-### Getting access to the Admin panel
-Visiting `http://sdlt.int/admin?showloginform=1` should give you access to login with your admin credentials. If no login box appears, delete `/SDLT/app/_config/auth.yml` and restart php-fpm and nginx.
+# What kind of environment is this? One of "dev", "test" or "live"
+# live is default because warnings on PHP 7.4 stop test from letting
+# you login after a new setup
+SS_ENVIRONMENT_TYPE="live"
 
+# Database connection
+SS_DATABASE_CLASS="MySQLDatabase"
+SS_DATABASE_SERVER=127.0.0.1
+SS_DATABASE_PORT=3306
+SS_DATABASE_NAME=sdlt
+SS_DATABASE_USERNAME=sdlt
+SS_DATABASE_PASSWORD=sdltpassword
+
+# The url for use by the CLI SAPI
+SS_BASE_URL="https://my-sdlt.dept.govt.nz"
+SS_DEFAULT_ADMIN_USERNAME="admin"
+SS_DEFAULT_ADMIN_PASSWORD="admin"
+
+# JIRA
+JIRA_USERNAME="janedoe@dept.govt.nz"
+JIRA_API_KEY="<Generated_By_JIRA>"
+JIRA_ATLASSIAN_INSTANCE="https://mydept.atlassian.net"
+
+# NGINX
+NGINX_HOST=localhost
+
+# PHP
+PHP_VERSION=7.2
+
+# MySQL
+MYSQL_ROOT_PASSWORD=rootpassword
+MYSQL_VERSION=5.7.30
+```
 ### Silverstripe Setup
-Once that is all complete. From the `/sdlt_deployment/SDLT` folder, as user `nobody` execute:
+Next we'll setup the Silverstripe Database layout and import the default records.
+From the command line, in `/opt/SDLT/` execute the following (note: SetupSDLTDataTask will take a few minutes to complete)
 ```
 vendor/bin/sake dev/build flush=
-cd themes/sdlt
-npm install
-./node_modules/.bin/gulp build
-cd ../../
+vendor/bin/sake dev/tasks/HydrateCustomConfig
+vendor/bin/sake dev/tasks/SetupSDLTDataTask
 composer vendor-expose
-cd ../
 ```
-Finally, you want to edit `SDLT/app/_config/theme.yml` to ensure the `sdlt` theme is enabled. This can be done by replacing `simple` with `sdlt` if you picked the `simple` theme during installation.
 
-At this point, you can restart php-fpm and nginx and have SS pick up all changes/configurations required to run the SDLT.
+### Accessing the Site
+At this point, you can restart nginx and php-fpm to have SS pick up all changes/configurations required to run the SDLT.
 
-### Importing Questions and Pillars from NZTA Set
-The NZ Transport Agency is providing it's configuration for the SDLT as part of the Open Source product. This means you can import all of the questions and configuration the Transport Agency is using.
-
-To do this....
+The site can be accessed through http://sdlt.int (or the IP/hostname of your machine)
 
 
 
