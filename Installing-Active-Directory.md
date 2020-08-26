@@ -71,7 +71,7 @@ SilverStripe\Core\Injector\Injector:
 
 ```
 
-You need to add some values to your .env (or SetEnv) to configure the modules. Follow these instructions to obtain these values from Azure active directory: https://www.symbiote.com.au/blog/azure-active-directory-and-silverstripe/. `.env` is fine for development environments, but production environments should store these in environment variables.
+You need to add some values to your .env (or SetEnv) to configure the modules. Follow these instructions to obtain these values from Azure active directory: [https://www.symbiote.com.au/blog/azure-active-directory-and-silverstripe/](https://web.archive.org/web/20190309113139/https://www.symbiote.com.au/blog/azure-active-directory-and-silverstripe/). `.env` is fine for development environments, but production environments should store these in environment variables.
 
 ```
 # Taken from the "Application ID" ; Azure AD => App Registrations => {App}
