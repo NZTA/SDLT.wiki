@@ -60,7 +60,7 @@ This will take 3-5 minutes to start on the first run as the PHP container will b
 ```
 docker logs -f sdlt_php
 ```
-When you see the message `x` this means the container has finished instantiating.
+When you see the message `NOTICE: ready to handle connections` this means the container has finished instantiating.
 
 ### Accessing the Site
 At this point, you can restart Apache and have SS pick up all changes/configurations required to run the SDLT.
