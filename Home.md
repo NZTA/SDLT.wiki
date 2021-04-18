@@ -30,4 +30,4 @@ _Note: The SDLT has not been tested to work on Windows. Please use a Linux based
 - [Digital Security Risk Assessment](https://github.com/NZTA/SDLT/wiki/Basic-Config:-DSRA)
 
 #### Technical Information
-- [JIRA Integration](https://github.com/NZTA/SDLT/wiki/JIRA-Integration)
+- [JIRA Integration (Deprecated)](https://github.com/NZTA/SDLT/wiki/JIRA-Integration)
