@@ -4,7 +4,7 @@ The SDLT comes pre-configured with 27 tasks ([Task Information](https://github.c
 
 If you want to add or edit a Task, this can be done by accessing the administration panel `http://sdlt-ip/admin` and going to `Questionnaires` on the left hand menu. You should have selected the `Tasks` tab on the top right. This will give you a list of all tasks in the SDLT. You can click `Add Task` to create a new task, or click on an existing task to modify it.
 
-_Note: You cannot modify how a task is allocated through it's configuration. This is done by editing the Questionnaire or Task that allocates it to the submission. You can view where the task is allocated by clicking on the `Used On` tab when viewing a task.`
+_Note: You cannot modify how a task is allocated through it's configuration. This is done by editing the Questionnaire or Task that allocates it to the submission. You can view where the task is allocated by clicking on the `Used On` tab when viewing a task.`_
 
 #### Creating Tasks
 When creating new tasks, the types are defined [here](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Tasks). 
