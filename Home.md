@@ -12,7 +12,7 @@ The SDLT is built from 3 fundamental pieces of functionality:
 - [Installation/Setup Instructions - Nginx](https://github.com/NZTA/SDLT/wiki/Installation-Setup-Nginx)
 - [Installation/Setup Instructions - Docker](https://github.com/NZTA/SDLT/wiki/Installation-Setup-Docker)
 
-_Note: The SDLT has not been tested to work on Windows. Please use a Linux based Operating System_
+_Note: The SDLT has not been tested to run on Windows. Please use a Linux based Operating System to host the SDLT server. User devices can be Linux, Windows or MacOS using Edge, Chrome, FireFox or Safari._
 
 #### Basic Concepts
 - [Pillars (Deliverable Types)](https://github.com/NZTA/SDLT/wiki/Basic-Concepts:-Pillars)
