@@ -29,5 +29,10 @@ _Note: The SDLT has not been tested to run on Windows. Please use a Linux based 
 - [Creating/Editing Questions](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Create-Edit-Questions)
 - [Digital Security Risk Assessment](https://github.com/NZTA/SDLT/wiki/Basic-Config:-DSRA)
 
+#### Basic Administration Tasks
+- [Accessing the Administration Panel and Customisation](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Admin-Panel)
+- [Accessing the Administration Panel and Customisation](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Admin-Panel)
+- [Accessing the Administration Panel and Customisation](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Admin-Panel)
+- [Accessing the Administration Panel and Customisation](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Admin-Panel)
 #### Technical Information
 - [JIRA Integration (Deprecated)](https://github.com/NZTA/SDLT/wiki/JIRA-Integration)
