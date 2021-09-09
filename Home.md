@@ -33,7 +33,7 @@ _Note: The SDLT has not been tested to run on Windows. Please use a Linux based 
 
 #### Advanced Configuration
 - [Creating Risk Assessment Control Sets](https://github.com/NZTA/SDLT/wiki/Advanced-Config:-Creating-Control-Sets)
-- [Importing/Exporting Control Sets](https://github.com/NZTA/SDLT/wiki/Advanced-Config:-Importing-Exporting-Control-Sets)
+- [Creating/Importing/Exporting Control Sets](https://github.com/NZTA/SDLT/wiki/Advanced-Config:-Creating-Control-Sets)
 
 #### Basic Administration Tasks
 - [Changing Submitter On Submission](https://github.com/NZTA/SDLT/wiki/Basic-Admin:-Change-Submitter)
