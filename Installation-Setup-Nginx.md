@@ -29,7 +29,7 @@ This deployment is using a simple HTTP based connection. We're not covering any 
 
 Create the nginx configuration file `/etc/nginx/vhosts.d/sdlt.conf`
 
-A simple, usable configuration file is: https://docs.silverstripe.org/en/4/getting_started/installation/how_to/configure_nginx/
+A simple, usable configuration file is: https://forum.silverstripe.org/t/nginx-webserver-configuration/2246
 
 Next, create the `assets` folder in `/opt/SDLT/public`
 
