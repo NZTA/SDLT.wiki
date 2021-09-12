@@ -39,7 +39,6 @@ _Note: The SDLT has not been tested to run on Windows. Please use a Linux based 
 - [Changing Submitter On Submission](https://github.com/NZTA/SDLT/wiki/Basic-Admin:-Change-Submitter)
 - [Changing Business Owner on Submission](https://github.com/NZTA/SDLT/wiki/Basic-Admin:-Change-Business-Owner)
 - [Deleting a Submission](https://github.com/NZTA/SDLT/wiki/Basic-Admin:-Delete-Submission)
-- [Un-Expiring a Submission](https://github.com/NZTA/SDLT/wiki/Basic-Config:-Admin-Panel)
 
 #### Advanced Administration Tasks
 - [Add Task to Submission](https://github.com/NZTA/SDLT/wiki/Advanced-Admin:-Add-Task-to-Submission)
