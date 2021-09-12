@@ -1,0 +1,4 @@
+## Deleting a Submission.
+In the `admin panel`, select `Questionnaire Submissions` from the left, then click the hourglass icon on the right to search for the submission. If you have a direct link to the submission's summary screen, then grabbing the UUID from the URL is the most efficient method. Once you have found the submission, click on it to enter it's details view. Under the `main` tab, change the status to `expired` and click `save` down the bottom.
+
+Alternatively, you can ask the submitter to go to the summary screen and click `edit answers`. If you have configured that questionnaire to expire then it will expire automatically that night if the time since it was started is longer than the expiration period.
