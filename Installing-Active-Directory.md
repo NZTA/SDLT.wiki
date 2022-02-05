@@ -13,7 +13,7 @@ composer.json
         "thenetworg/oauth2-azure": "^1.4.2"
 ```
 
-Create a new file in app/src/auth.yml with the following values:
+Create a new file in app/_config/auth.yml with the following values:
 ```yml
 ---
 Name: azure_auth
